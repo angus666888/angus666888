@@ -42,11 +42,11 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 <table>
   <tr>
     <td align="center">
-      <img src="./assets/wechat.png" width="200" alt="WeChat Pay" /><br />
+      <img src="./assets/wechat1.png" width="200" alt="WeChat Pay" /><br />
       <sub><b>WeChat Pay / 微信支付</b></sub>
     </td>
     <td align="center">
-      <img src="./assets/alipay.png" width="200" alt="Alipay" /><br />
+      <img src="./assets/alipay1.png" width="200" alt="Alipay" /><br />
       <sub><b>Alipay / 支付宝</b></sub>
     </td>
   </tr>
