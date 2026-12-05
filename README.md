@@ -4,6 +4,8 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 
 专注于构建**独立、零依赖**的 macOS 原生内核驱动与底层系统工具——不依赖第三方注入框架，不破坏系统完整性，还原纯粹的原生硬件体验。
 
+**Collaborator:** 顺路也可以看看朋友的主页 [Xelon233](https://github.com/Xelon233)
+
 ---
 
 ## Featured Projects
