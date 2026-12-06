@@ -15,7 +15,7 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 | **[MT7922AirLink](https://github.com/angus666888/MT7922AirLink)** | Networking | `稳定` | MediaTek MT7922 原生 macOS Wi-Fi 驱动，零依赖，支持原生 AirDrop（传统与 QUIC 协议） |
 | **[RTLWireDriver](https://github.com/angus666888/RTLWireDriver)** | Networking | `可日用 / 更新中` | Realtek 百兆 / 千兆 / 2.5G / 5G PCIe 有线网卡驱动，零依赖，支持 ASPM L1 省电与 AppleVTD 安全 DMA |
 | **[Bluetooth-guide](https://github.com/angus666888/Bluetooth-guide)** | Bluetooth | `稳定` | 各种独立蓝牙驱动，仿冒原生 `BCM_20703A1`，无需 Lilu 与 BlueToolFixup |
-| **[OpenHDA-Universal](https://github.com/angus666888/OpenHDA-Universal)** | Audio | `可日用 / 更新中` | 面向 macOS 26 的单 KEXT 通用 `IOAudioFamily` 驱动，免配置自动路由，完整保留 SIP |
+| **[OpenHDA-Universal](https://github.com/angus666888/OpenHDA-Universal)** | Audio | `稳定` | 面向 macOS 26 的单 KEXT 通用 `IOAudioFamily` 驱动，免配置自动路由，完整保留 SIP |
 | **[OpenDolby](https://github.com/angus666888/OpenDolby)** | Audio / DSP | `稳定` | 配合 OpenHDA 使用的底层音效挂钩与原生 SwiftUI 均衡器控制套件 |
 | **[HTPGSATADriver](https://github.com/angus666888/HTPGSATADriver)** | Storage | `已加载 / 稳定性未知` | 独立 macOS AHCI 热插拔 SATA/eSATA 驱动，支持 ASPM/ALPM 省电、端口电源控制与 `htpgsata` 命令行工具 |
 | **[ElanI2C](https://github.com/angus666888/ElanI2C)** | Input | `稳定` | 虚拟 `AppleMultitouchDevice` 驱动，为 ELAN I2C 触控板提供原生 macOS 多点触控和压感 |
