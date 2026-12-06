@@ -13,7 +13,8 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 | Project | Category | Description |
 | :--- | :--- | :--- |
 | **[MT7922AirLink](https://github.com/angus666888/MT7922AirLink)** | Networking | MediaTek MT7922 原生 macOS Wi-Fi 驱动，零依赖，支持原生 AirDrop（传统与 QUIC 协议） |
-| **[Bluetooth-guide](https://github.com/angus666888/Bluetooth-guide)** | Bluetooth |  各种独立蓝牙驱动，仿冒原生 `BCM_20703A1`，无需 Lilu 与 BlueToolFixup |
+| **[RTLWireDriver](https://github.com/angus666888/RTLWireDriver)** | Networking | Realtek 百兆 / 千兆 / 2.5G / 5G PCIe 有线网卡驱动，零依赖，支持 ASPM L1 省电与 AppleVTD 安全 DMA |
+| **[Bluetooth-guide](https://github.com/angus666888/Bluetooth-guide)** | Bluetooth | 各种独立蓝牙驱动，仿冒原生 `BCM_20703A1`，无需 Lilu 与 BlueToolFixup |
 | **[OpenHDA-Universal](https://github.com/angus666888/OpenHDA-Universal)** | Audio | 面向 macOS 26 的单 KEXT 通用 `IOAudioFamily` 驱动，免配置自动路由，完整保留 SIP |
 | **[OpenDolby](https://github.com/angus666888/OpenDolby)** | Audio / DSP | 配合 OpenHDA 使用的底层音效挂钩与原生 SwiftUI 均衡器控制套件 |
 | **[ElanI2C](https://github.com/angus666888/ElanI2C)** | Input | 虚拟 `AppleMultitouchDevice` 驱动，为 ELAN I2C 触控板提供原生 macOS 多点触控和压感 |
@@ -22,16 +23,16 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 
 ## Technical Focus
 
-* **Languages:** C, C++, Swift, Python, ASL (ACPI)
-* **Systems:** macOS Kernel / IOKit, IOAudioFamily, OpenCore, Windows KMDF, Linux
-* **Hardware:** Embedded Systems (STM32 / ESP32), PCIe & USB Driver Reverse Engineering
+- **Languages:** C, C++, Swift, Python, ASL (ACPI)
+- **Systems:** macOS Kernel / IOKit, IOAudioFamily, OpenCore, Windows KMDF, Linux
+- **Hardware:** Embedded Systems (STM32 / ESP32), PCIe & USB Driver Reverse Engineering
 
 ---
 
 ## Community
 
-* **QQ 讨论交流群：** `708393964`
-* 驱动反馈、日志提交与功能建议请优先在对应仓库提交 **Issues**。
+- **QQ 讨论交流群：** `708393964`
+- 驱动反馈、日志提交与功能建议请优先在对应仓库提交 **Issues**。
 
 ---
 
