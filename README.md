@@ -19,6 +19,7 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 | **[OpenDolby](https://github.com/angus666888/OpenDolby)** | Audio / DSP | `稳定` | 配合 OpenHDA 使用的底层音效挂钩与原生 SwiftUI 均衡器控制套件 |
 | **[HTPGSATADriver](https://github.com/angus666888/HTPGSATADriver)** | Storage | `已加载 / 稳定性未知` | 独立 macOS AHCI 热插拔 SATA/eSATA 驱动，支持 ASPM/ALPM 省电、端口电源控制与 `htpgsata` 命令行工具 |
 | **[ElanI2C](https://github.com/angus666888/ElanI2C)** | Input | `稳定` | 虚拟 `AppleMultitouchDevice` 驱动，为 ELAN I2C 触控板提供原生 macOS 多点触控和压感 |
+| **[PCIeASPMWakeFix](https://github.com/angus666888/PCIeASPMWakeFix)** | Power / PCIe | `稳定` | 独立 macOS 内核扩展，用于修复睡眠唤醒后的 PCIe ASPM 电源管理状态，保障设备省电与 CPU 低功耗驻留 |
 
 ---
 
