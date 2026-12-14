@@ -8,11 +8,17 @@ macOS Kernel Extensions, Native Drivers & Low-Level Systems.
 
 ---
 
+> [!IMPORTANT]
+> **Wi-Fi 驱动迁移公告**：`MT7922AirLink` 已趋于完善并正式归档。后续 Wi-Fi 驱动开发已全面迁移至 **[Macos26Wifi-AirLink](https://github.com/angus666888/Macos26Wifi-AirLink)**，以持续扩展更多无线网卡芯片的原生兼容。
+
+---
+
 ## Featured Projects
 
 | Project | Category | Status | Description |
 | :--- | :--- | :--- | :--- |
-| **[MT7922AirLink](https://github.com/angus666888/MT7922AirLink)** | Networking | `稳定` | MediaTek MT7922 原生 macOS Wi-Fi 驱动，零依赖，支持原生 AirDrop（传统与 QUIC 协议） |
+| **[Macos26Wifi-AirLink](https://github.com/angus666888/Macos26Wifi-AirLink)** | Networking | `开发中` | 面向 macOS 26 的多芯片原生 Wi-Fi 驱动项目，零依赖，支持原生 AirDrop，接替 `MT7922AirLink` 持续扩展更多芯片兼容性 |
+| **[MT7922AirLink](https://github.com/angus666888/MT7922AirLink)** | Networking | `稳定 / 已归档` | MediaTek MT7922 原生 macOS Wi-Fi 驱动，零依赖，支持原生 AirDrop（传统与 QUIC 协议），功能已完善并归档 |
 | **[RTLWireDriver](https://github.com/angus666888/RTLWireDriver)** | Networking | `可日用 / 更新中` | Realtek 百兆 / 千兆 / 2.5G / 5G PCIe 有线网卡驱动，零依赖，支持 ASPM L1 省电与 AppleVTD 安全 DMA |
 | **[Bluetooth-guide](https://github.com/angus666888/Bluetooth-guide)** | Bluetooth | `稳定` | 各种独立蓝牙驱动，仿冒原生 `BCM_20703A1`，无需 Lilu 与 BlueToolFixup |
 | **[OpenHDA-Universal](https://github.com/angus666888/OpenHDA-Universal)** | Audio | `稳定` | 面向 macOS 26 的单 KEXT 通用 `IOAudioFamily` 驱动，免配置自动路由，完整保留 SIP |
